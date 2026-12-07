@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.whimsical/mcp",
+  "title": "Whimsical",
+  "description": "Create and edit flowcharts, mind maps, wireframes, and docs in Whimsical, or search your workspace.",
+  "repository": {
+    "url": "https://github.com/WhimsicalCode/mcp-server-guide",
+    "source": "github"
+  },
+  "websiteUrl": "https://whimsical.com/mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/main/icon-256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/main/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.whimsical.com/mcp"
+    }
+  ]
+}
